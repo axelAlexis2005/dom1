@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Changer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-theme">
+  <div class="container">
+    <div class="header">
+      <h1>🎨 Color Changer</h1>
+    </div>
+    <div id="color-box" tabindex="0" aria-label="Color box"></div>
+    <div class="button-wrapper">
+      <button id="change-color-btn" aria-label="Change Color">Change Color</button>
+      <button id="theme-toggle" aria-label="Toggle Theme">🌙 Toggle Theme</button>
+    </div>
+    <div id="color-code" title="Click to copy" tabindex="0" aria-label="Copy color code">#FFFFFF</div>
+    <div id="color-history">
+      <h3>Color History</h3>
+      <ul id="history-list"></ul>
+      <button id="clear-history">Clear History</button>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
